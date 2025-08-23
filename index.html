@@ -8,25 +8,44 @@
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <style>
-        body{
+        body {
             background-image: url("./assets/bg.png");
             background-repeat: no-repeat;
             background-position: center 35%;
             background-blend-mode: multiply;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+        }
+
+        input::-webkit-outer-spin-button,
+        input::-webkit-inner-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+
+        /* Firefox */
+        input[type=number] {
+            -moz-appearance: textfield;
         }
     </style>
 </head>
 
 <body class="min-h-screen flex flex-col items-center justify-center gap-4 bg-gray-100">
     <img src="./assets/Group.png" alt="logo">
-<form action="" class="bg-white px-8 py-6 rounded-lg grid grid-flow-row w-3/4 sm:w-1/2 lg:w-1/4 gap-1">
-  <label class="pl-2 font-semibold" for="phone">Moblie:</label>
-  <input type="number" class="input bg-gray-100 rounded-full mb-4" maxlength="11" id="phone" placeholder="Type phone number" />
-  <label class="pl-2 font-semibold" for="pin">Pin:</label>
-  <input type="number" class="input bg-gray-100 rounded-full mb-4" maxlength="4" id="pin" placeholder="Type 4-digit pin" />
-  <button type="submit" class="btn btn-primary">Submit</button>
-</form>
-<script src="./index.js"></script>
+    <form action="" class="bg-white px-8 py-6 rounded-lg grid grid-flow-row w-3/4 sm:w-1/2 lg:w-1/4 gap-1">
+        <label class="pl-2 font-semibold" for="phone">Moblie:</label>
+        <input type="number" class="input bg-gray-100 rounded-full mb-4" maxlength="11" id="phone"
+            placeholder="Type phone number" />
+        <label class="pl-2 font-semibold" for="pin">Pin:</label>
+        <input type="number" class="input bg-gray-100 rounded-full mb-4" maxlength="4" id="pin"
+            placeholder="Type 4-digit pin" />
+        <button type="submit" class="btn btn-primary rounded-full">Submit</button>
+    </form>
+    <script src="./index.js"></script>
 </body>
 
 </html>
