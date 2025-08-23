@@ -1,53 +1,242 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Payoo - Home</title>
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .active {
+            background-color: #29499536;
+            border: 1px solid #0240d2;
+        }
+    </style>
 </head>
-<body>
-    <nav class="flex justify-between items-center w-11/12 mx-auto p-4">
-        <div class="flex items-center gap-4">
-            <img src="./assets/Group.png" alt="logo image">
-            <span>
-                <p class="font-bold text-xl">$4500</p>
-                <small>Available Balance</small>
-            </span>
+
+<body class="bg-gray-300 min-h-screen">
+    <header class="bg-white border-b-1 border-gray-400">
+        <nav class="flex justify-between items-center w-11/12 mx-auto p-4">
+            <div class="flex items-center gap-4">
+                <img src="./assets/Group.png" alt="logo image" height="40" width="40">
+                <span>
+                    <p class="font-bold text-xl">$4500</p>
+                    <small>Available Balance</small>
+                </span>
+            </div>
+            <button class="btn"><i class="fa-solid fa-arrow-up-from-bracket fa-rotate-270"></i> Log Out</button>
+        </nav>
+    </header>
+    <main>
+        <div class="bg-white px-2 space-y-2 py-6">
+            <h1 class="w-11/12 mx-auto font-bold text-3xl">🔥Welcome to Payoo</h1>
+            <p class="w-11/12 mx-auto text-gray-600 font-semibold">Enjoy easy and convenient financial services with us.
+                Cashout charge is low and </p>
         </div>
-        <button>Log Out</button>
-    </nav>
-    <hr>
-    <main class="w-11/12 mx-auto">
-        <h1 class="font-bold text-3xl">🔥Welcome to Payoo</h1>
-        <p class="text-gray-600 font-semibold">Enjoy easy and convenient financial services with us. Cashout charge is low and </p>
-        <section class="grid grid-cols-3 md:grid-cols-4 lg:grid-cols-6 place-content-center gap-4 p-4 text-center">
-            <a href="#" class="p-4 flex flex-col lg:flex-row items-center justify-center gap-4 border-1 border-gray-500 rounded">
-                <img src="./assets/wallet1.png" alt="money adding image">
-                <small class="font-semibold text-gray-700">Add Money</small>
-            </a>
-            <a href="#" class="p-4 flex flex-col lg:flex-row items-center justify-center gap-4 border-1 border-gray-500 rounded">
-                <img src="./assets/send1.png" alt="Cashout image">
-                <small class="font-semibold text-gray-700">Cashout</small>
-            </a>
-            <a href="#" class="p-4 flex flex-col lg:flex-row items-center justify-center gap-4 border-1 border-gray-500 rounded">
-                <img src="./assets/money1.png" alt="Money Transfer image">
-                <small class="font-semibold text-gray-700">Transfer Money</small>
-            </a>
-            <a href="#" class="p-4 flex flex-col lg:flex-row items-center justify-center gap-4 border-1 border-gray-500 rounded">
-                <img src="./assets/bonus1.png" alt="bounus image">
-                <small class="font-semibold text-gray-700">Get Bonus</small>
-            </a>
-            <a href="#" class="p-4 flex flex-col lg:flex-row items-center justify-center gap-4 border-1 border-gray-500 rounded">
-                <img src="./assets/purse1.png" alt="billing image">
-                <small class="font-semibold text-gray-700">Pay Bill</small>
-            </a>
-            <a href="#" class="p-4 flex flex-col lg:flex-row items-center justify-center gap-4 border-1 border-gray-500 rounded">
-                <img src="./assets/transaction1.png" alt="transaction image">
-                <small class="font-semibold text-gray-700">Transactions</small>
-            </a>
+        <section class="bg-white rounded-b-2xl shadow-2xl/40 shadow-gray-700 px-2 pb-3">
+            <div id="menu-buttons"
+                class="w-11/12 mx-auto grid grid-cols-3 md:grid-cols-4 lg:grid-cols-6 place-content-center gap-4 p-4 text-center">
+                <button
+                    class="cursor-pointer p-4 flex flex-col lg:flex-row items-center justify-center gap-4 border-1 border-gray-500 rounded">
+                    <img src="./assets/wallet1.png" alt="money adding image">
+                    <small class="font-semibold text-gray-700">Add Money</small>
+                </button>
+                <button
+                    class="cursor-pointer p-4 flex flex-col lg:flex-row items-center justify-center gap-4 border-1 border-gray-500 rounded">
+                    <img src="./assets/send1.png" alt="Cashout image">
+                    <small class="font-semibold text-gray-700">Cashout</small>
+                    </a>
+                    <button
+                        class="cursor-pointer p-4 flex flex-col lg:flex-row items-center justify-center gap-4 border-1 border-gray-500 rounded">
+                        <img src="./assets/money1.png" alt="Money Transfer image">
+                        <small class="font-semibold text-gray-700">Transfer Money</small>
+                    </button>
+                    <button
+                        class="cursor-pointer p-4 flex flex-col lg:flex-row items-center justify-center gap-4 border-1 border-gray-500 rounded">
+                        <img src="./assets/bonus1.png" alt="bounus image">
+                        <small class="font-semibold text-gray-700">Get Bonus</small>
+                    </button>
+                    <button
+                        class="cursor-pointer p-4 flex flex-col lg:flex-row items-center justify-center gap-4 border-1 border-gray-500 rounded">
+                        <img src="./assets/purse1.png" alt="billing image">
+                        <small class="font-semibold text-gray-700">Pay Bill</small>
+                    </button>
+                    <button
+                        class="cursor-pointer p-4 flex flex-col lg:flex-row items-center justify-center gap-4 border-1 border-gray-500 rounded">
+                        <img src="./assets/transaction1.png" alt="transaction image">
+                        <small class="font-semibold text-gray-700">Transactions</small>
+                    </button>
+            </div>
         </section>
+        <div id="container">
+            <section class="w-11/12 mx-auto p-4">
+                <div class="flex justify-between">
+                    <h2 class="font-bold text-3xl">Latest Payment</h2>
+                    <button>View All</button>
+                </div>
+                <div
+                    class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 place-content-center gap-4 my-6">
+                    <span
+                        class="bg-white rounded-lg shadow-md/30 shadow-gray-600 flex items-center justify-around px-2 py-4">
+                        <section class="flex items-center justify-between gap-3">
+                            <img src="./assets/wallet1.png" alt="trasaction details image">
+                            <span>
+                                <h2 class="font-bold text-lg">Electricity Bill</h2>
+                                <p>Today 01:44 AM</p>
+                            </span>
+                        </section>
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </span>
+                    <span
+                        class="bg-white rounded-lg shadow-md/30 shadow-gray-600 flex items-center justify-around px-2 py-4">
+                        <section class="flex items-center justify-between gap-3">
+                            <img src="./assets/wallet1.png" alt="trasaction details image">
+                            <span>
+                                <h2 class="font-bold text-lg">Bank Deposit</h2>
+                                <p>Today 01:44 AM</p>
+                            </span>
+                        </section>
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </span>
+                    <span
+                        class="bg-white rounded-lg shadow-md/30 shadow-gray-600 flex items-center justify-around px-2 py-4">
+                        <section class="flex items-center justify-between gap-3">
+                            <img src="./assets/wallet1.png" alt="trasaction details image">
+                            <span>
+                                <h2 class="font-bold text-lg">Mobile Recharge</h2>
+                                <p>Today 01:44 AM</p>
+                            </span>
+                        </section>
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </span>
+                    <span
+                        class="bg-white rounded-lg shadow-md/30 shadow-gray-600 flex items-center justify-around px-2 py-4">
+                        <section class="flex items-center justify-between gap-3">
+                            <img src="./assets/wallet1.png" alt="trasaction details image">
+                            <span>
+                                <h2 class="font-bold text-lg">Gas Bill</h2>
+                                <p>Today 01:44 AM</p>
+                            </span>
+                        </section>
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </span>
+                </div>
+            </section>
+            <section class="w-11/12 mx-auto p-4">
+                <div class="flex justify-between">
+                    <h2 class="font-bold text-3xl">Add Money</h2>
+                </div>
+                <form action="" class="bg-white mx-auto my-2 px-8 py-6 rounded-lg grid grid-flow-row w-11/12 sm:w-1/2 lg:w-1/3 gap-1">
+                    <label class="pl-2 font-semibold" for="coupon">Enter Bonus Coupon:</label>
+                    <input type="text" class="input bg-gray-100 rounded-full mb-4" id="coupon"
+                        placeholder="Enter your coupon" />
+                    <button type="submit" class="btn btn-primary rounded-full">Get Bonus</button>
+                </form>
+            </section>
+            <section class="w-11/12 mx-auto p-4">
+                <div class="flex justify-between">
+                    <h2 class="font-bold text-3xl">Cash Out</h2>
+                </div>
+                <form action="" class="bg-white mx-auto my-2 px-8 py-6 rounded-lg grid grid-flow-row w-11/12 sm:w-1/2 lg:w-1/3 gap-1">
+                    <label class="pl-2 font-semibold" for="coupon">Enter Bonus Coupon:</label>
+                    <input type="text" class="input bg-gray-100 rounded-full mb-4" id="coupon"
+                        placeholder="Enter your coupon" />
+                    <button type="submit" class="btn btn-primary rounded-full">Get Bonus</button>
+                </form>
+            </section>
+            <section class="w-11/12 mx-auto p-4">
+                <div class="flex justify-between">
+                    <h2 class="font-bold text-3xl">Transfer Money</h2>
+                </div>
+                <form action="" class="bg-white mx-auto my-2 px-8 py-6 rounded-lg grid grid-flow-row w-11/12 sm:w-1/2 lg:w-1/3 gap-1">
+                    <label class="pl-2 font-semibold" for="coupon">Enter Bonus Coupon:</label>
+                    <input type="text" class="input bg-gray-100 rounded-full mb-4" id="coupon"
+                        placeholder="Enter your coupon" />
+                    <button type="submit" class="btn btn-primary rounded-full">Get Bonus</button>
+                </form>
+            </section>
+            <section class="w-11/12 mx-auto p-4">
+                <div class="flex justify-between">
+                    <h2 class="font-bold text-3xl">Get Bonus</h2>
+                </div>
+                <form action="" class="bg-white mx-auto my-2 px-8 py-6 rounded-lg grid grid-flow-row w-11/12 sm:w-1/2 lg:w-1/3 gap-1">
+                    <label class="pl-2 font-semibold" for="coupon">Enter Bonus Coupon:</label>
+                    <input type="text" class="input bg-gray-100 rounded-full mb-4" id="coupon"
+                        placeholder="Enter your coupon" />
+                    <button type="submit" class="btn btn-primary rounded-full">Get Bonus</button>
+                </form>
+            </section>
+            <section class="w-11/12 mx-auto p-4">
+                <div class="flex justify-between">
+                    <h2 class="font-bold text-3xl">Pay Bill</h2>
+                </div>
+                <form action="" class="bg-white mx-auto my-2 px-8 py-6 rounded-lg grid grid-flow-row w-11/12 sm:w-1/2 lg:w-1/3 gap-1">
+                    <label class="pl-2 font-semibold" for="coupon">Enter Bonus Coupon:</label>
+                    <input type="text" class="input bg-gray-100 rounded-full mb-4" id="coupon"
+                        placeholder="Enter your coupon" />
+                    <button type="submit" class="btn btn-primary rounded-full">Get Bonus</button>
+                </form>
+            </section>
+            <section class="w-11/12 mx-auto p-4">
+                <div class="flex justify-between">
+                    <h2 class="font-bold text-3xl">Transaction History</h2>
+                    <button>View All</button>
+                </div>
+                <div
+                    class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 place-content-center gap-4 my-6">
+                    <span
+                        class="bg-white rounded-lg shadow-md/30 shadow-gray-600 flex items-center justify-around px-2 py-4">
+                        <section class="flex items-center justify-between gap-3">
+                            <img src="./assets/wallet1.png" alt="trasaction details image">
+                            <span>
+                                <h2 class="font-bold text-lg">Electricity Bill</h2>
+                                <p>Today 01:44 AM</p>
+                            </span>
+                        </section>
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </span>
+                    <span
+                        class="bg-white rounded-lg shadow-md/30 shadow-gray-600 flex items-center justify-around px-2 py-4">
+                        <section class="flex items-center justify-between gap-3">
+                            <img src="./assets/wallet1.png" alt="trasaction details image">
+                            <span>
+                                <h2 class="font-bold text-lg">Bank Deposit</h2>
+                                <p>Today 01:44 AM</p>
+                            </span>
+                        </section>
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </span>
+                    <span
+                        class="bg-white rounded-lg shadow-md/30 shadow-gray-600 flex items-center justify-around px-2 py-4">
+                        <section class="flex items-center justify-between gap-3">
+                            <img src="./assets/wallet1.png" alt="trasaction details image">
+                            <span>
+                                <h2 class="font-bold text-lg">Mobile Recharge</h2>
+                                <p>Today 01:44 AM</p>
+                            </span>
+                        </section>
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </span>
+                    <span
+                        class="bg-white rounded-lg shadow-md/30 shadow-gray-600 flex items-center justify-around px-2 py-4">
+                        <section class="flex items-center justify-between gap-3">
+                            <img src="./assets/wallet1.png" alt="trasaction details image">
+                            <span>
+                                <h2 class="font-bold text-lg">Gas Bill</h2>
+                                <p>Today 01:44 AM</p>
+                            </span>
+                        </section>
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </span>
+                </div>
+            </section>
+        </div>
     </main>
+    <script src="./home.js"></script>
 </body>
+
 </html>
